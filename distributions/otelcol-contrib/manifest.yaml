@@ -88,6 +88,7 @@ exporters:
   - gomod: github.com/open-telemetry/opentelemetry-collector-contrib/exporter/syslogexporter v0.124.0
   - gomod: github.com/open-telemetry/opentelemetry-collector-contrib/exporter/tencentcloudlogserviceexporter v0.124.0
   - gomod: github.com/open-telemetry/opentelemetry-collector-contrib/exporter/zipkinexporter v0.124.0
+  - gomod: github.com/destrex271/postgresexporter 04b1bd0a149f8a3299135b4ebe5427745eef9897
 
 processors:
   - gomod: go.opentelemetry.io/collector/processor/batchprocessor v0.124.0
